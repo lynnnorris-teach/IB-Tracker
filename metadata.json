@@ -1,0 +1,5 @@
+{
+  "name": "IB Attendance Tracker",
+  "description": "An attendance management system for IB students with automated threshold alerts and AI-assisted email drafting.",
+  "requestFramePermissions": []
+}
